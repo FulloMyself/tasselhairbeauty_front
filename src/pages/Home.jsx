@@ -25,14 +25,10 @@ const Home = () => {
 
   // Team members data
   const teamMembers = [
-    { id: 1, name: "Sandra", role: "Staff - Nails Department", specialization: "Nail Tech", image: `${assetsPath}images/team/sandra.jpeg`, bio: "Sandra is a skilled nail technician with a passion for creating beautiful and unique nail designs.", quote: "Beautiful nails are the perfect finishing touch to any look.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" },
-    { id: 2, name: "Nomonde", role: "Staff - Beauty and Skincare Department", specialization: "Beauty Therapist", image: `${assetsPath}images/team/nomonde.jpeg`, bio: "Nomonde brings precision and artistry to every treatment.", quote: "Healthy skin is beautiful skin.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" },
-    { id: 3, name: "Natasha", role: "Staff - Hair and Kiddies Department", specialization: "Kiddies Hair Stylist", image: `${assetsPath}images/team/natasha.jpeg`, bio: "Natasha's creative styling and gentle approach have made her a favorite among young clients.", quote: "Every child deserves to feel special.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" },
-    { id: 4, name: "Cynthia", role: "Staff - Hair and Kiddies Department", specialization: "Kiddies Hair Stylist", image: `${assetsPath}images/team/cynthia.jpeg`, bio: "Cynthia specializes in creating magical hairstyles for children.", quote: "Beautiful hair expresses personality.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" },
-    { id: 5, name: "Tiny", role: "Staff - Hair and Kiddies Department", specialization: "Kiddies Hair Stylist", image: `${assetsPath}images/team/tiny.jpeg`, bio: "Tiny's gentle approach makes kids feel comfortable.", quote: "Every child's hair is unique.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" },
-    { id: 6, name: "Thando", role: "Staff - Hair and Kiddies Department", specialization: "Kiddies Hair Stylist", image: `${assetsPath}images/team/thando.jpeg`, bio: "Thando loves creating fun styles for kids.", quote: "Happy kids, happy parents.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" },
-    { id: 7, name: "Keisha", role: "Staff - Receptionist and Hair Department", specialization: "Hair Stylist, Receptionist", image: `${assetsPath}images/team/keisha.jpeg`, bio: "The friendly face behind your bookings.", quote: "Your smile is our greatest reward.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" },
-    { id: 8, name: "Cheslyn", role: "Staff - Hair Department", specialization: "Barber", image: `${assetsPath}images/team/cheslyn.jpeg`, bio: "Cheslyn specializes in precision cuts for men and children.", quote: "A great haircut changes everything.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" }
+    { id: 1, name: "Nomonde", role: "Staff - Beauty and Skincare Department", specialization: "Beauty Therapist", image: `${assetsPath}images/team/nomonde.jpeg`, bio: "Nomonde brings precision and artistry to every treatment.", quote: "Healthy skin is beautiful skin.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" },
+    { id: 2, name: "Tiny", role: "Staff - Hair and Kiddies Department", specialization: "Kiddies Hair Stylist", image: `${assetsPath}images/team/tiny.jpeg`, bio: "Tiny's gentle approach makes kids feel comfortable.", quote: "Every child's hair is unique.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" },
+    { id: 3, name: "Thando", role: "Staff - Hair and Kiddies Department", specialization: "Kiddies Hair Stylist", image: `${assetsPath}images/team/thando.jpeg`, bio: "Thando loves creating fun styles for kids.", quote: "Happy kids, happy parents.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" },
+    { id: 4, name: "Cheslyn", role: "Staff - Hair Department", specialization: "Barber", image: `${assetsPath}images/team/cheslyn.jpeg`, bio: "Cheslyn specializes in precision cuts for men and children.", quote: "A great haircut changes everything.", instagram: "https://www.instagram.com/tasselhairandbeautystudio_/", whatsapp: "https://wa.me/27729605153" }
   ];
 
   // Gallery items
@@ -564,14 +560,6 @@ const Home = () => {
                 <span className={`specials-dot ${currentSpecialSlide === 4 ? 'active' : ''}`} onClick={() => setCurrentSpecialSlide(4)}></span>
                 <span className={`specials-dot ${currentSpecialSlide === 5 ? 'active' : ''}`} onClick={() => setCurrentSpecialSlide(5)}></span>
               </div>
-              <div className="past-specials">
-                <div className="past-header"><p className="label">Previously Featured</p><h3>Fan Favorites</h3></div>
-                <div className="past-grid">
-                  <div className="past-card"><p>Summer Glow Package</p><small>Jan - Feb 2026</small></div>
-                  <div className="past-card"><p>Holiday Hair Special</p><small>Dec 2025</small></div>
-                  <div className="past-card"><p>Valentine's Couple Deal</p><small>Feb 2026</small></div>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -719,6 +707,16 @@ const Home = () => {
                 <div className="loc-item"><span className="loc-icon"><i className="fas fa-location-dot"></i></span><div className="loc-text"><strong>Address</strong><p>101 Bellairs Drive, Glenvista<br />Johannesburg South</p></div></div>
                 <div className="loc-item"><span className="loc-icon"><i className="fab fa-whatsapp"></i></span><div className="loc-text"><strong>WhatsApp bookings</strong><p>072 960 5153</p></div></div>
                 <div className="loc-item"><span className="loc-icon"><i className="fas fa-walking"></i></span><div className="loc-text"><strong>Walk‑ins</strong><p>Welcome — subject to availability</p></div></div>
+                <div className="loc-item"><span className="loc-icon"><i className="fas fa-clock"></i></span><div className="loc-text"><strong>Operating Hours</strong><p>Monday – Saturday: 8am – 6pm<br />Sunday: 8am – 4pm</p></div></div>
+              </div>
+              <div className="holiday-hours fade">
+                <strong>Festive Trading Hours</strong>
+                <p>16 December: Sunday Hours (8am – 4pm)</p>
+                <p>24 December: Sunday Hours (8am – 4pm)</p>
+                <p>31 December: 8am – 6pm</p>
+                <p>25 – 27 December: Closed</p>
+                <p>1 – 5 January: Closed</p>
+                <p>Store reopens Wednesday, 6 January, for normal trade.</p>
               </div>
               <div className="fade" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                 <a href="https://wa.me/27729605153" className="btn-gold" target="_blank" rel="noopener noreferrer"><i className="fab fa-whatsapp"></i> WhatsApp Us</a>

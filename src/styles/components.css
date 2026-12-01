@@ -612,6 +612,29 @@
   font-size: 0.95rem;
 }
 
+.holiday-hours {
+  margin: -1rem 0 2.5rem;
+  padding: 1.25rem;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: var(--radius-md);
+  background: rgba(212, 175, 55, 0.08);
+}
+
+.holiday-hours strong {
+  display: block;
+  margin-bottom: 0.75rem;
+  color: var(--gold-light);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.holiday-hours p {
+  margin: 0.35rem 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.9rem;
+}
+
 .map-box {
   height: 320px;
   border: 1px solid rgba(255, 255, 255, 0.1);
