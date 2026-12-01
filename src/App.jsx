@@ -25,6 +25,7 @@ import BookingPage from './pages/BookingPage';
 import ProtectedRoute from './components/auth/ProtectedRoute';
 import LoyaltyDashboard from './components/customer/LoyaltyDashboard';
 import InstallPWA from './components/common/InstallPWA';
+import FestiveEffects from './components/common/FestiveEffects';
 
 // Styles - Import in correct order
 import './styles/variables.css';
@@ -192,6 +193,7 @@ function App() {
               <Route path="*" element={<NotFound />} />
             </Routes>
             <InstallPWA />
+            <FestiveEffects />
           </UserProvider>
         </CartProvider>
       </AuthProvider>
